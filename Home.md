@@ -2556,7 +2556,7 @@ En este ejemplo, `fetch` se utiliza para hacer una solicitud de red. Luego `awai
 
 ### Buenas Prácticas y Recomendaciones
 
--Usar `async` y `await` para Mejorar la Legibilidad: Es preferible usar  `async` y `await` sobre las promesas tradicionales cuando sea posible para que el código sea más fácil de leer y entender.
+- Usar `async` y `await` para Mejorar la Legibilidad: Es preferible usar  `async` y `await` sobre las promesas tradicionales cuando sea posible para que el código sea más fácil de leer y entender.
 
 - Manejo Adecuado de Errores: Si queremos controlar errores o promesas rechazadas con `async/await`, siempre podemos usar bloques `try/catch`.
 
